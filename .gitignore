@@ -1,0 +1,11 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# GitHub has 100MB file limit. Keep large PDF locally only.
+public/portfolio/stardust-sweets/*.pdf

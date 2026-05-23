@@ -1,0 +1,6 @@
+{
+  "name": "Visual Designer Portfolio",
+  "description": "A charming macaron-colored personal portfolio website for a visual and graphic designer, featuring case studies, design concepts, interactive elements, and contact options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

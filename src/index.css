@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Quicksand:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Set font family variables */
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Quicksand", "Comfortaa", "Inter", sans-serif;
+  --font-serif: "Playfair Display", "Georgia", serif;
+
+  /* Custom macaron colors for helper utility classes */
+  --color-macaron-cream: #FFFDF9;
+  --color-macaron-pink: #FFF0F2;
+  --color-macaron-purple: #F3EEFF;
+  --color-macaron-apricot: #FFF4EA;
+  --color-macaron-blue: #E8F4FD;
+  --color-macaron-sage: #EDF4EC;
+
+  /* Floating keyframe animations inside Tailwind v4 */
+  --animate-float-slow: float-slow 8s ease-in-out infinite;
+  --animate-float-medium: float-medium 6s ease-in-out infinite;
+  --animate-float-fast: float-fast 4s ease-in-out infinite;
+  --animate-blob-drift: blob-drift 20s infinite alternate;
+
+  @keyframes float-slow {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-12px) rotate(2deg); }
+  }
+
+  @keyframes float-medium {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-8px) rotate(-3deg); }
+  }
+
+  @keyframes float-fast {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-5px) rotate(4deg); }
+  }
+
+  @keyframes blob-drift {
+    0% { transform: translate(0px, 0px) scale(1) rotate(0deg); }
+    33% { transform: translate(30px, -40px) scale(1.1) rotate(120deg); }
+    66% { transform: translate(-20px, 20px) scale(0.95) rotate(240deg); }
+    100% { transform: translate(0px, 0px) scale(1) rotate(360deg); }
+  }
+}
+
+/* Custom scrollbar to match the pastel macaron aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFFDF9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #EFE4DC;
+  border-radius: 99px;
+  border: 2px solid #FFFDF9;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #DCCEC4;
+}
+
+/* Base resets & cozy styles */
+body {
+  background-color: #FFFDF9;
+  color: #373330;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Interactive custom card grid highlight utilities */
+.pattern-dots {
+  background-image: radial-gradient(#F3EEFF 1.5px, transparent 1.5px);
+  background-size: 16px 16px;
+}
+
+.pattern-grid {
+  background-image: linear-gradient(to right, #FFF4EA 1px, transparent 1px),
+                    linear-gradient(to bottom, #FFF4EA 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Floating custom stickers cursors */
+.sticker-cursor {
+  cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='%23FFF0F2' stroke='%23FFB2BE' stroke-width='2'><path d='M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z'/></svg>") 12 12, auto;
+}
