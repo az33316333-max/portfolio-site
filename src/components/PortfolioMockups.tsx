@@ -364,7 +364,7 @@ function DiffuserCisMockup() {
    1.1 Stardust Sweets CIS PDF Preview
    ========================================== */
 function StardustSweetsCisMockup() {
-  const totalPages = 22;
+  const totalPages = 24;
   const [pageIdx, setPageIdx] = useState(1);
   const [isZoomOpen, setIsZoomOpen] = useState(false);
 
